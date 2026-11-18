@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a postdoctoral researcher in cryptography at ULB (Université Libre de Bruxelles) working with [Christophe Petit](https://christophe.petit.web.ulb.be/).
+I am a postdoctoral researcher in cryptography at ULB (Université Libre de Bruxelles) working with [Christophe Petit](https://christophe.petit.web.ulb.be/) and mathematician.
 
 Previously, I was a postdoc in mathematics at Ghent University, in the Algebra group led by [Tom De Medts](https://algebra.ugent.be/~tdemedts/index.php), and part of the EOS project "High-dimensional expanders and Kac-Moody-Steinberg groups" (in collaboration with Timothée Marquis and Pierre-Emmanuel Caprace from UCLouvain),  an Instructor in Mathematics at Brandeis University and a Zuckerman postdoctoral fellow at the Einstein Institute of Mathematics of the Hebrew University of Jerusalem, hosted by [Elon Lindenstrauss](http://www.ma.huji.ac.il/~elon/index.html).
 
@@ -20,6 +20,7 @@ Mathematics, Cryptography, and Quantum Computing, including various areas of pos
 
 ## Preprints
 
+- Equidistribution of Gross lattices of supersingular elliptic curves (2026, [arXiv](https://arxiv.org/html/2611.18167v1))
 - Computing endomorphisms of superspecial principally polarized abelian surfaces in time and memory $p^{4/5+o(1)}$, with [Marc Houben](https://houbenmr.github.io/) (2026, [ePrint](https://eprint.iacr.org/2026/2530))
 - A uniform bound for the minimal degree of an isogeny between principally polarized superspecial abelian surfaces (2026, [arXiv](https://arxiv.org/abs/2610.12080))
 - Small degree isogenies between conjugate principally polarized superspecial abelian surfaces (2026, [arXiv](https://arxiv.org/abs/2609.17330))
