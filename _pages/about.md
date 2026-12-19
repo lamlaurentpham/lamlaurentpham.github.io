@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a postdoctoral researcher in cryptography at ULB (Université Libre de Bruxelles) working with [Christophe Petit](https://christophe.petit.web.ulb.be/) and mathematician.
+I am a postdoctoral researcher in cryptography at ULB (Université Libre de Bruxelles) and mathematician working with [Christophe Petit](https://christophe.petit.web.ulb.be/).
 
 Previously, I was a postdoc in mathematics at Ghent University, in the Algebra group led by [Tom De Medts](https://algebra.ugent.be/~tdemedts/index.php), and part of the EOS project "High-dimensional expanders and Kac-Moody-Steinberg groups" (in collaboration with Timothée Marquis and Pierre-Emmanuel Caprace from UCLouvain),  an Instructor in Mathematics at Brandeis University and a Zuckerman postdoctoral fellow at the Einstein Institute of Mathematics of the Hebrew University of Jerusalem, hosted by [Elon Lindenstrauss](http://www.ma.huji.ac.il/~elon/index.html).
 
