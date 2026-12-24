@@ -20,6 +20,7 @@ Mathematics, Cryptography, and Quantum Computing, including various areas of pos
 
 ## Preprints
 
+- The Siegel parahoric isogeny graph of principally polarized superspecial abelian varieties (2026, [arXiv](https://arxiv.org/abs/2612.32373), [ePrint](https://eprint.iacr.org/2026/3499))
 - Equidistribution of Gross lattices of supersingular elliptic curves (2026, [arXiv](https://arxiv.org/html/2611.18167v1))
 - Computing endomorphisms of superspecial principally polarized abelian surfaces in time and memory $p^{4/5+o(1)}$, with [Marc Houben](https://houbenmr.github.io/) (2026, [ePrint](https://eprint.iacr.org/2026/2530))
 - A uniform bound for the minimal degree of an isogeny between principally polarized superspecial abelian surfaces (2026, [arXiv](https://arxiv.org/abs/2610.12080))
